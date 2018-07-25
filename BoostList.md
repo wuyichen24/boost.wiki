@@ -22,7 +22,6 @@ Return a new BoostList by applying a function to all elements of this BoostList.
 
 ### flatMap
 Return a new BoostList by first applying a function to all elements of this BoostList, and then flattening the results.
-- Example
 ```java
 BoostList<String> list = new BoostList<String>();
 list.add("apple,tree,car,king");
@@ -34,8 +33,9 @@ BoostList<String> newList = list.flatMap(new FlatMapFunction<String, String>() {
 		return Arrays.asList(s.split(","));        // split one element into multiple elements
 	}
 });
-```
+
 So the new list will have: "apple", "tree", "car", "king", "open", "door", "window", "run", "high", "small", "tall", "computer", "team".
+```
 
 ### mapToPair
 Return a new BoostMap by applying a transforming function to all elements of this BoostList.
