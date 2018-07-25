@@ -79,7 +79,7 @@ So the new list will have: "apple", "tree", "car", "king", "open", "door", "wind
 #### countByValue
 &nbsp;&nbsp;&nbsp;&nbsp;Return the count of each unique value in this BoostList as a map of (value, count) pairs. 
 ```
-{aaa, bbb, ddd, aaa, eee, rrr, eee, aaa}.countByValue() = {(aaa,3),(bbb,1),(ddd,1),(eee,2),(rrr,1)}
+{a,a,a,b,b,e,r,e,a}.countByValue() = {(a,3),(b,1),(d,1),(e,2),(r,1)}
 ```
 
 #### take
