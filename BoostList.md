@@ -13,15 +13,18 @@ stringBoostList.foreach(new VoidFunction<String>() {
     }
 });
 ```
+
+---
+
 ### Methods for BoostList
 #### filter
-Return a new BoostList containing only the elements that satisfy a predicate.
+&nbsp;&nbsp;&nbsp;&nbsp;Return a new BoostList containing only the elements that satisfy a predicate.
 
 #### map
-Return a new BoostList by applying a function to all elements of this BoostList.
+&nbsp;&nbsp;&nbsp;&nbsp;Return a new BoostList by applying a function to all elements of this BoostList.
 
 #### flatMap
-Return a new BoostList by first applying a function to all elements of this BoostList, and then flattening the results.
+&nbsp;&nbsp;&nbsp;&nbsp;Return a new BoostList by first applying a function to all elements of this BoostList, and then flattening the results.
 ```java
 BoostList<String> list = new BoostList<String>();
 list.add("apple,tree,car,king");
@@ -38,46 +41,46 @@ So the new list will have: "apple", "tree", "car", "king", "open", "door", "wind
 ```
 
 #### mapToPair
-Return a new BoostMap by applying a transforming function to all elements of this BoostList.
+&nbsp;&nbsp;&nbsp;&nbsp;Return a new BoostMap by applying a transforming function to all elements of this BoostList.
 
 #### distinct
-Remove duplicates. This is based on equals() to identify the same elements.
+&nbsp;&nbsp;&nbsp;&nbsp;Remove duplicates. This is based on equals() to identify the same elements.
 
 #### union
-Produce an BoostList containing elements from both.
+&nbsp;&nbsp;&nbsp;&nbsp;Produce an BoostList containing elements from both.
 
 #### intersection
-Return a BoostList containing only elements found in both 2 BoostLists.
+&nbsp;&nbsp;&nbsp;&nbsp;Return a BoostList containing only elements found in both 2 BoostLists.
 ```
 {1,2,3}.intersection({3,4,5}) = {3} 
 ```
 
 #### subtract
-Remove the contents of one BoostList.
+&nbsp;&nbsp;&nbsp;&nbsp;Remove the contents of one BoostList.
 ```
 {1,2,3}.subtract({3,4,5}) = {1,2}
 ```
 
 #### cartesian
-Return the Cartesian product (all ordered pairs) of 2 BoostLists.
+&nbsp;&nbsp;&nbsp;&nbsp;Return the Cartesian product (all ordered pairs) of 2 BoostLists.
 ```
 {a,b,c}.cartesian({x,y,z}) = {(a,x),(a,y),(a,z),(b,x),(b,y),(b,z),(c,x),(c,y),(c,z)}
 ```
 
 #### foreach
-Applies a function to all elements of this BoostList. It is the alteration of for-loop.
+&nbsp;&nbsp;&nbsp;&nbsp;Applies a function to all elements of this BoostList. It is the alteration of for-loop.
 
 #### collect
-Convert a BoostList into a normal ArrayList.
+&nbsp;&nbsp;&nbsp;&nbsp;Convert a BoostList into a normal ArrayList.
 
 #### count
-Return the number of elements in the BoostList.
+&nbsp;&nbsp;&nbsp;&nbsp;Return the number of elements in the BoostList.
 
 #### countByValue
-Return the count of each unique value in this BoostList as a map of (value, count) pairs. 
+&nbsp;&nbsp;&nbsp;&nbsp;Return the count of each unique value in this BoostList as a map of (value, count) pairs. 
 ```
 {aaa, bbb, ddd, aaa, eee, rrr, eee, aaa}.countByValue() = {(aaa,3),(bbb,1),(ddd,1),(eee,2),(rrr,1)}
 ```
 
 #### take
-Take the first N elements of this BoostList.
+&nbsp;&nbsp;&nbsp;&nbsp;Take the first N elements of this BoostList.
