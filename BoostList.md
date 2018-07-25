@@ -5,3 +5,11 @@ for (String str : stringList) {
     System.out.println(str);
 }
 ```
+But for BoostList, you can do it like:
+```java
+stringBoostList.foreach(new VoidFunction<String>() {
+    public void call(String str) {
+       System.out.println(str);
+    }
+});
+```
