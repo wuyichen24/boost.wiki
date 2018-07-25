@@ -2,6 +2,6 @@ BoostList is based on ArrayList. But it provides you the different way to loop o
 For example, if you want to loop on each element in string list, the traditional way is
 ```java
 for (String str : stringList) {
-System.out.println(str);
+    System.out.println(str);
 }
 ```
