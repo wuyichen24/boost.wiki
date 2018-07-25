@@ -6,7 +6,6 @@ Apache Spark is an open-source cluster-computing framework and it has as its arc
 For this boost project, the functionality of clustering-computing has been removed and just keep the smell of smell of functional programming and the way for representing Map Reduce.
 
 ## Table of Contents
-- [Overview](https://github.com/wuyichen24/boost/wiki/Overview)
 - [Getting Started](https://github.com/wuyichen24/boost/wiki/Getting-Started)
 - [Data Structures](https://github.com/wuyichen24/boost/wiki/Data-Structures)
    - [BoostList](https://github.com/wuyichen24/boost/wiki/BoostList)
