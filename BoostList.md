@@ -13,3 +13,4 @@ stringBoostList.foreach(new VoidFunction<String>() {
     }
 });
 ```
+### Methods for BoostList
