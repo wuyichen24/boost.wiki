@@ -43,7 +43,7 @@ Return a new BoostMap by applying a transforming function to all elements of thi
 #### distinct
 Remove duplicates. This is based on equals() to identify the same elements.
 
-### union
+#### union
 Produce an BoostList containing elements from both.
 
 #### intersection
@@ -58,7 +58,7 @@ Remove the contents of one BoostList.
 {1,2,3}.subtract({3,4,5}) = {1,2}
 ```
 
-### cartesian
+#### cartesian
 Return the Cartesian product (all ordered pairs) of 2 BoostLists.
 ```
 {a,b,c}.cartesian({x,y,z}) = {(a,x),(a,y),(a,z),(b,x),(b,y),(b,z),(c,x),(c,y),(c,z)}
@@ -67,7 +67,7 @@ Return the Cartesian product (all ordered pairs) of 2 BoostLists.
 #### foreach
 Applies a function to all elements of this BoostList. It is the alteration of for-loop.
 
-### collect
+#### collect
 Convert a BoostList into a normal ArrayList.
 
 #### count
