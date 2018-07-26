@@ -16,8 +16,8 @@ stringBoostList.foreach(new VoidFunction<String>() {
 
 ---
 
-### Methods for BoostList
-#### filter
+## Methods for BoostList
+### filter
 Return a new BoostList containing only the elements that satisfy a predicate.
 
 #### map
