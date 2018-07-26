@@ -1,1 +1,1 @@
-BoostEntry
+The wrapper class for representing the entry of BoostMultimap. This class is the combination of AbstractMapEntry and ImmutableEntry.
