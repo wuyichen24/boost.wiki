@@ -5,3 +5,4 @@
    - [BoostMultimap](https://github.com/wuyichen24/boost/wiki/BoostMultimap)
    - [BoostEntry](https://github.com/wuyichen24/boost/wiki/BoostEntry)
    - [BoostPair](https://github.com/wuyichen24/boost/wiki/BoostPair)
+- [WordCount Example](https://github.com/wuyichen24/boost/wiki/WordCount-Example)
