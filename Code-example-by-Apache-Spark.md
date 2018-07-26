@@ -16,7 +16,7 @@ public class WordCount1 {
     public static class WordCountMap extends Mapper<Object, Text, Text, IntWritable> {
         @Override
         public void map(Object key, Text value, Context context) throws IOException, InterruptedException {
-	    String line = value.toString();
+	    String line = value.toString();    // each value is one line in the paragraph
 	    StringTokenizer tokenizer = new StringTokenizer(line);
             while (tokenizer.hasMoreTokens()) {
 	        String nextToken = tokenizer.nextToken();
