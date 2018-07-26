@@ -6,8 +6,14 @@ Apache Spark is an open-source cluster-computing framework and it has as its arc
 For this boost project, the functionality of clustering-computing has been removed and just keep the smell of smell of functional programming and the way for representing Map Reduce.
 
 ## Table of Contents
+- [Overview](https://github.com/wuyichen24/boost/wiki)
 - [Getting Started](https://github.com/wuyichen24/boost/wiki/Getting-Started)
 - [Data Structures](https://github.com/wuyichen24/boost/wiki/Data-Structures)
    - [BoostList](https://github.com/wuyichen24/boost/wiki/BoostList)
    - [BoostMap](https://github.com/wuyichen24/boost/wiki/BoostMap)
    - [BoostMultimap](https://github.com/wuyichen24/boost/wiki/BoostMultimap)
+   - [BoostEntry](https://github.com/wuyichen24/boost/wiki/BoostEntry)
+   - [BoostPair](https://github.com/wuyichen24/boost/wiki/BoostPair)
+- [WordCount Example](https://github.com/wuyichen24/boost/wiki/WordCount-Example)
+   - [Code example by Boost](https://github.com/wuyichen24/boost/wiki/Code-example-by-Boost)
+   - [Code example by Apache Spark](https://github.com/wuyichen24/boost/wiki/Code-example-by-Apache-Spark)
