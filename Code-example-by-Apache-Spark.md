@@ -1,3 +1,5 @@
+This class will read the text file in the HDFS and counts the number of occurrences of each word in a given paragraph. The result will be exported to a new file in HDFS.
+
 ```java
 import java.io.IOException;
 import java.util.*;
