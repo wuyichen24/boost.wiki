@@ -1,1 +1,1 @@
-BoostMap
+BoostMap is based on HashMap. But it provides you the different way to manipulate the entries in a map. It also provides you the traditional ReduceByKey() function with is the second stage of MapReduce algorithm.
