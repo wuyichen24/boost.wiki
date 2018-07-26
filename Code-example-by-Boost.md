@@ -7,7 +7,7 @@ list.add("high apple tall king team");
 ```
 
 
-First, the flapMap function is to split each line into words, each element in the new BoostList is one word.
+First, the **flapMap** function is to split each line into words, each element in the new BoostList is one word.
 ```java		
 BoostList<String> newList = list.flatMap(new FlatMapFunction<String, String>() {
     public Iterable<String> call(String s) { 
@@ -17,7 +17,7 @@ BoostList<String> newList = list.flatMap(new FlatMapFunction<String, String>() {
 ```
 
 
-Second, the mapToPair function to mark each word as one occurrence. The BoostList is converted into BoostMap and each element in it is {word, 1}.
+Second, the **mapToPair** function to mark each word as one occurrence. The BoostList is converted into BoostMap and each element in it is {word, 1}.
 ```java		
 BoostMap<String, Integer> newMap = newList.mapToPair(new PairFunction<String, String, Integer>() {
     public BoostPair<String, Integer> call(String s) {
@@ -27,7 +27,7 @@ BoostMap<String, Integer> newMap = newList.mapToPair(new PairFunction<String, St
 ```
 
 
-Finally, the reduceByKey function is to accumulate the total number of occurrences of each unique word.
+Finally, the **reduceByKey** function is to accumulate the total number of occurrences of each unique word.
 ```java		
 BoostMap<String, Integer> resultMap = newMap.reduceByKey(new Function2<Integer, Integer, Integer>() {
     public Integer call(Integer i1, Integer i2) {
