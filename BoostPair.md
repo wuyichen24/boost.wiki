@@ -1,1 +1,1 @@
-BoostPair
+The data structure represents the element of the BoostMap. The mapToPair() function of BoostMap uses this data structure to apply a function to all elements of this BoostMap.
