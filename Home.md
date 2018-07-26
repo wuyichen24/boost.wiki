@@ -17,3 +17,5 @@ For this boost project, the functionality of clustering-computing has been remov
 - [WordCount Example](https://github.com/wuyichen24/boost/wiki/WordCount-Example)
    - [Code example by Boost](https://github.com/wuyichen24/boost/wiki/Code-example-by-Boost)
    - [Code example by Apache Spark](https://github.com/wuyichen24/boost/wiki/Code-example-by-Apache-Spark)
+- Releases
+   - [v1.1](https://github.com/wuyichen24/boost/releases/tag/v1.1)
