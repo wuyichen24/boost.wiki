@@ -5,10 +5,10 @@
 #### Download
 You can use git clone to download:
 ```
-git clone https://github.com/wuyichen24/boost.git
+git clone https://github.com/wuyichen24/datarecord.git
 ```
 Or download ZIP file directly:
-[Download ZIP](https://github.com/wuyichen24/boost/archive/master.zip)
+[Download ZIP](https://github.com/wuyichen24/datarecord/archive/master.zip)
 
 ### IDE integration
 1. Eclipse
